@@ -1,0 +1,44 @@
+Core Switch Geria
+CLI: Password@123
+*STP Protocol* -copy below start slide 5-
+
+interface GigabitEthernet 0/1
+ switchport access vlan 201
+ spanning-tree portfast
+!
+interface GigabitEthernet 0/2
+ switchport access vlan 201
+ spanning-tree portfast
+!
+interface GigabitEthernet 0/3
+ switchport access vlan 201
+ spanning-tree portfast
+!
+interface GigabitEthernet 0/4
+ switchport access vlan 201
+
+
+interface GigabitEthernet 0/1
+ switchport mode trunk
+ switchport trunk native vlan 201
+ switchport trunk allowed vlan only 21-24,400,600,700
+ spanning-tree portfast
+
+interface GigabitEthernet 0/2
+ switchport mode trunk
+ switchport trunk native vlan 201
+ switchport trunk allowed vlan only 21-24,400,600,700
+ spanning-tree portfast
+
+interface GigabitEthernet 0/3
+ switchport mode trunk
+ switchport trunk native vlan 201
+ switchport trunk allowed vlan only 21-24,400,600,700
+ spanning-tree portfast
+
+interface GigabitEthernet 0/4
+ switchport mode trunk
+ switchport trunk native vlan 201
+ switchport trunk allowed vlan only 21-24,400,600,700
+ spanning-tree portfast
+
